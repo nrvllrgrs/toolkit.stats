@@ -1,0 +1,26 @@
+{
+    "name": "ToolkitEditor.Stats",
+    "rootNamespace": "",
+    "references": [
+        "ToolkitEditor",
+        "ToolkitEditor.VisualScripting",
+        "ToolkitEngine",
+        "ToolkitEngine.Stats",
+        "Unity.VisualScripting.Core",
+        "Unity.VisualScripting.Flow",
+        "Unity.VisualScripting.Core.Editor",
+        "Unity.VisualScripting.Flow.Editor",
+        "ToolkitEngine.SaveManagement"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

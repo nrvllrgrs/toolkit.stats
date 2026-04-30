@@ -1,0 +1,24 @@
+{
+    "name": "ToolkitEngine.Stats",
+    "rootNamespace": "",
+    "references": [
+        "ToolkitEngine",
+        "ToolkitEngine.VisualScripting",
+        "Unity.VisualScripting.Core",
+        "Unity.VisualScripting.Flow",
+        "NaughtyAttributes.Core",
+        "UniTask",
+        "ToolkitEngine.SaveManagement",
+        "ToolkitEngine.Scene",
+        "Unity.Localization"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

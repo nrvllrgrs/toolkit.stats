@@ -1,0 +1,13 @@
+{
+  "name": "com.toolkit.stats",
+  "displayName": "Stats Toolkit",
+  "version": "1.0.0",
+  "unity": "2019.4",
+  "description": "A set components to attributes and skills.",
+  "keywords": [
+    "toolkit"
+  ],
+  "category": "Toolkit",
+  "dependencies": {},
+  "_fingerprint": "3bb01ca00e32f98e262f052eebdcda981273c7ed"
+}
